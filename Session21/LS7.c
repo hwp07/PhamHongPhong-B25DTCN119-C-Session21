@@ -33,7 +33,6 @@ void displayBook(struct Book b) {
            b.id, b.title, b.author, b.price, b.category);
 }
 
-// Hi?n th? t?t c? sách
 void displayAll(struct Book books[], int n) {
     if(n == 0) {
         printf("Chua co sach nao.\n");

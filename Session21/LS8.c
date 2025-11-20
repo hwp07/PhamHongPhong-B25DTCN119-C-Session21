@@ -58,7 +58,6 @@ void inputProduct(struct Product products[], int *n, float *revenue) {
         *revenue -= quantity * importPrice;
         printf("Da tang so luong san pham hien co.\n");
     } else {
-        // Thêm s?n ph?m m?i
         products[*n].id = *n + 1;
         strcpy(products[*n].name, name);
         products[*n].importPrice = importPrice;
